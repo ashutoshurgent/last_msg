@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: last-msg
+    env: docker
+    plan: free
+    autoDeploy: true
